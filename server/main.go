@@ -22,7 +22,7 @@ func main() {
 	//listen on the port
 	lis, err := net.Listen("tcp", port)
 	if err != nil {
-		log.Fatalf("Failed to start server %v", err)
+		log.Fatalf("Failed to start the server %v", err)
 	}
 	// create a new gRPC server
 	grpcServer := grpc.NewServer()
