@@ -3,7 +3,7 @@ package main
 import (
 	"log"
 
-	pb "github.com/akhil/grpc-demo/proto"
+	pb "github.com/akshat/grpc-demo/proto"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 )

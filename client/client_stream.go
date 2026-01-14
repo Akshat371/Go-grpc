@@ -5,7 +5,7 @@ import (
 	"log"
 	"time"
 
-	pb "github.com/akhil/grpc-demo/proto"
+	pb "github.com/akshat/grpc-demo/proto"
 )
 
 func callSayHelloClientStream(client pb.GreetServiceClient, names *pb.NamesList) {

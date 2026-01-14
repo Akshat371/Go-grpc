@@ -4,7 +4,7 @@ import (
 	"io"
 	"log"
 
-	pb "github.com/akhil/grpc-demo/proto"
+	pb "github.com/akshat/grpc-demo/proto"
 )
 
 func (s *helloServer) SayHelloBidirectionalStreaming(stream pb.GreetService_SayHelloBidirectionalStreamingServer) error {

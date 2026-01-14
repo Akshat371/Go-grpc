@@ -6,7 +6,7 @@ import (
 	"log"
 	"time"
 
-	pb "github.com/akhil/grpc-demo/proto"
+	pb "github.com/akshat/grpc-demo/proto"
 )
 
 func callSayHelloBidirectionalStream(client pb.GreetServiceClient, names *pb.NamesList) {
@@ -16,11 +16,11 @@ func callSayHelloBidirectionalStream(client pb.GreetServiceClient, names *pb.Nam
 		log.Fatalf("Could not send names: %v", err)
 	}
 
-	waitc := make(chan struct{})
+	waitc := make(chan struct{})//creates a channel that carries no data at all for sending and receiving stream
 
 	go func() {
 		for {
-			message, err := stream.Recv()
+			message, err := stream.Recv() 
 			if err == io.EOF {
 				break
 			}

@@ -1,4 +1,4 @@
-module github.com/akhil/grpc-demo
+module github.com/akshat/grpc-demo
 
 go 1.18
 
